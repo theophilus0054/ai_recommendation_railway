@@ -34,6 +34,30 @@ class TestIbuHamil(unittest.TestCase):
         _, batasi = detect_hazards('Fish, tuna, canned', 'IBU_HAMIL')
         self.assertIn('TUNA', batasi)
 
+    def test_pantangan_kafein_membuang_kopi_dan_teh_berkalori(self):
+        # M14: produk teh & kopi dengan kalori > 10 kkal wajib dibuang saat pantangan 'kafein',
+        # sedangkan herbal tea tanpa kafein dan makanan normal tetap lolos.
+        df = pd.DataFrame([
+            {'id': '1', 'name': 'Sweet Iced Tea', 'calories': 90.0, 'protein': 0.0, 'fat': 0.0, 'carbs': 22.0,
+             'sugars': 20.0, 'sodium': 10.0, 'cholesterol': 0.0, 'label_risiko': '', 'food_type': 'beverage', 'tekstur': 'cair'},
+            {'id': '2', 'name': 'Matcha Latte', 'calories': 160.0, 'protein': 5.0, 'fat': 4.0, 'carbs': 25.0,
+             'sugars': 18.0, 'sodium': 60.0, 'cholesterol': 10.0, 'label_risiko': '', 'food_type': 'beverage', 'tekstur': 'cair'},
+            {'id': '3', 'name': 'Black Tea Latte', 'calories': 120.0, 'protein': 4.0, 'fat': 3.0, 'carbs': 19.0,
+             'sugars': 14.0, 'sodium': 45.0, 'cholesterol': 8.0, 'label_risiko': '', 'food_type': 'beverage', 'tekstur': 'cair'},
+            {'id': '4', 'name': 'Teh Manis Hangat', 'calories': 85.0, 'protein': 0.0, 'fat': 0.0, 'carbs': 21.0,
+             'sugars': 21.0, 'sodium': 5.0, 'cholesterol': 0.0, 'label_risiko': '', 'food_type': 'beverage', 'tekstur': 'cair'},
+            {'id': '5', 'name': 'Green Tea Smoothie', 'calories': 140.0, 'protein': 3.0, 'fat': 2.0, 'carbs': 28.0,
+             'sugars': 16.0, 'sodium': 25.0, 'cholesterol': 0.0, 'label_risiko': '', 'food_type': 'beverage', 'tekstur': 'cair'},
+            {'id': '6', 'name': 'Iced Coffee Latte', 'calories': 130.0, 'protein': 5.0, 'fat': 4.0, 'carbs': 18.0,
+             'sugars': 12.0, 'sodium': 55.0, 'cholesterol': 10.0, 'label_risiko': '', 'food_type': 'beverage', 'tekstur': 'cair'},
+            {'id': '7', 'name': 'Chamomile Tea', 'calories': 15.0, 'protein': 0.0, 'fat': 0.0, 'carbs': 3.0,
+             'sugars': 0.0, 'sodium': 2.0, 'cholesterol': 0.0, 'label_risiko': '', 'food_type': 'beverage', 'tekstur': 'cair'},
+            {'id': '8', 'name': 'Oatmeal', 'calories': 150.0, 'protein': 5.0, 'fat': 3.0, 'carbs': 27.0,
+             'sugars': 1.0, 'sodium': 0.0, 'cholesterol': 0.0, 'label_risiko': '', 'food_type': 'carb', 'tekstur': 'lunak'},
+        ])
+        out = filter_dataset(df, 'kafein', 'IBU_HAMIL')
+        self.assertEqual(sorted(out['name'].tolist()), ['Chamomile Tea', 'Oatmeal'])
+
     def test_rubrik_folat_zat_besi_kafein(self):
         baik = {'folate': 80, 'iron': 3.0, 'vitamin_c': 20, 'caffeine': 0, 'n_limit_kategori': 0}
         kopi = {'folate': 0, 'iron': 0, 'vitamin_c': 0, 'caffeine': 95, 'n_limit_kategori': 1}

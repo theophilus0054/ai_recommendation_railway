@@ -131,7 +131,8 @@ PANTANGAN_PHRASES: dict[str, list[str]] = {
     'jeroan':       ['liver', 'giblets', 'tripe', 'heart', 'jeroan', 'hati', 'ati', 'usus', 'babat'],
     'mie instan':   ['instant noodles', 'ramen', 'mie instan', 'mi instan'],
     'babi':         ['pork', 'bacon', 'ham', 'lard', 'babi'],
-    'kafein':       ['coffee', 'espresso', 'caffeine', 'energy drink', 'cola', 'kopi'],
+    'kafein':       ['coffee', 'espresso', 'caffeine', 'energy drink', 'cola', 'kopi',
+                     'tea', 'teh', 'matcha', 'green tea', 'black tea'],
     'kopi':         ['coffee', 'espresso', 'kopi'],
     'santan':       ['coconut milk', 'coconut cream', 'santan'],
     'makanan olahan': ['sausage', 'frankfurter', 'bacon', 'luncheon meat', 'nugget', 'sosis', 'kornet', 'hot dog'],
@@ -1068,6 +1069,7 @@ def _ekstrak_llm(text: Optional[str]) -> Optional[dict]:
 # Frasa yang namanya beririsan dengan produk lain: 'kentang' (potato) tidak boleh membuang 'Sweet Potato'.
 PENGECUALIAN_FRASA: dict[str, list[str]] = {
     'kentang': ['sweet potato', 'sweet potatoes'],
+    'kafein':  ['herbal tea', 'chamomile tea', 'decaf', 'caffeine-free', 'caffeine free'],
 }
 def _kata_frasa(frasa: str) -> list[str]:
     """Kata kunci untuk frasa bebas: dari kamus, atau frasa itu sendiri plus bentuk jamak ('lentil' -> 'lentils')."""
