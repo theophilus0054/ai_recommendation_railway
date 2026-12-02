@@ -1,0 +1,5105 @@
+{
+  "metadata": {
+    "dokumen": "Evidence Output NutriScale AI Engine — Konsultasi Stakeholder (20 Variasi)",
+    "dibuat_pada": "2026-12-01 10:02:22 WIB",
+    "git_commit": "3df515c",
+    "sumber_katalog": "data/supabase_products.json (64 produk snapshot -> 60 produk aktif kalori > 10 kkal)",
+    "model_versi": "lr-v3 (4 model Logistic Regression: UMUM, IBU_HAMIL, ANAK_BALITA, PASCA_OPERASI)",
+    "total_kasus": 20
+  },
+  "kasus": [
+    {
+      "kode": "U-01",
+      "grup": "UMUM",
+      "tipe_batasan": "1. Tanpa Alergi & Tanpa Pantangan",
+      "deskripsi": "Dewasa Normal (L, 30 th, 68 kg/172 cm, BMI 23.0)",
+      "input_profil": {
+        "userId": "konsul-u01",
+        "tanggal": "2026-12-01",
+        "umur": 30,
+        "jenisKelamin": "LAKI_LAKI",
+        "beratBadan": 68,
+        "tinggiBadan": 172,
+        "kategoriKondisi": "UMUM",
+        "alergi": "",
+        "pantanganMedis": "",
+        "nutrisi": {
+          "lifeStage": "adult19Plus",
+          "calories": 2200,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 275.0
+          },
+          "protein": {
+            "percent": 20,
+            "grams": 110.0
+          },
+          "fat": {
+            "percent": 30,
+            "grams": 73.3
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 23.0,
+          "statusNutrisi": "Normal"
+        }
+      },
+      "alergi": "",
+      "pantangan": "",
+      "target_kkal": 2200,
+      "target_makro": {
+        "protein_g": 110.0,
+        "fat_g": 73.3,
+        "carbs_g": 275.0
+      },
+      "aktual": {
+        "kalori": 2475.0,
+        "protein": 113.1,
+        "lemak": 29.9,
+        "karbo": 454.0,
+        "cakupan_pct": 112.5
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "18",
+              "nama": "Quinoa",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 240.0,
+              "protein": 8.0,
+              "lemak": 4.0,
+              "karbo": 42.0,
+              "skor": 98.1,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "2",
+              "nama": "Fresh Chicken Breast",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 165.0,
+              "protein": 31.0,
+              "lemak": 4.0,
+              "karbo": 0.0,
+              "skor": 89.4,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "54",
+              "nama": "Fresh Apple Juice",
+              "peran": "buah/sayur",
+              "jenis": "fruit",
+              "qty": 2,
+              "kalori": 120.0,
+              "protein": 0.6,
+              "lemak": 0.4,
+              "karbo": 28.0,
+              "skor": 46.9,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 525.0,
+          "total_protein": 39.6,
+          "total_lemak": 8.4,
+          "total_karbo": 70.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "45",
+              "nama": "Ajwa Dates",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 277.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 75.0,
+              "skor": 54.5,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 277.0,
+          "total_protein": 2.0,
+          "total_lemak": 0.0,
+          "total_karbo": 75.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "13",
+              "nama": "Oatmeal",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 300.0,
+              "protein": 10.0,
+              "lemak": 6.0,
+              "karbo": 54.0,
+              "skor": 96.7,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "44",
+              "nama": "Mung Beans",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 347.0,
+              "protein": 24.0,
+              "lemak": 1.0,
+              "karbo": 63.0,
+              "skor": 99.5,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 172.0,
+              "protein": 4.0,
+              "lemak": 0.0,
+              "karbo": 40.0,
+              "skor": 49.8,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 819.0,
+          "total_protein": 38.0,
+          "total_lemak": 7.0,
+          "total_karbo": 157.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "38",
+              "nama": "Baked Potato Chips",
+              "peran": "selingan",
+              "jenis": "snack",
+              "qty": 1,
+              "kalori": 400.0,
+              "protein": 4.0,
+              "lemak": 14.0,
+              "karbo": 65.0,
+              "skor": 44.8,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 400.0,
+          "total_protein": 4.0,
+          "total_lemak": 14.0,
+          "total_karbo": 65.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "58",
+              "nama": "Strained Rice Porridge",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 120.0,
+              "protein": 2.5,
+              "lemak": 0.5,
+              "karbo": 26.0,
+              "skor": 96.4,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "19",
+              "nama": "Lentils",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 2,
+              "kalori": 232.0,
+              "protein": 18.0,
+              "lemak": 0.0,
+              "karbo": 40.0,
+              "skor": 99.2,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "17",
+              "nama": "Broccoli",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 3,
+              "kalori": 102.0,
+              "protein": 9.0,
+              "lemak": 0.0,
+              "karbo": 21.0,
+              "skor": 20.9,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 454.0,
+          "total_protein": 29.5,
+          "total_lemak": 0.5,
+          "total_karbo": 87.0
+        }
+      },
+      "pelengkap": [
+        "Honey",
+        "Almonds",
+        "Extra Virgin Olive Oil"
+      ],
+      "alergi_terdeteksi": [],
+      "pantangan_terdeteksi": [],
+      "kandidat_aman": 60,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "U-02",
+      "grup": "UMUM",
+      "tipe_batasan": "2a. Alergi Saja (Seafood)",
+      "deskripsi": "Dewasa Normal (P, 28 th, 56 kg/160 cm, BMI 21.9)",
+      "input_profil": {
+        "userId": "konsul-u02",
+        "tanggal": "2026-12-01",
+        "umur": 28,
+        "jenisKelamin": "PEREMPUAN",
+        "beratBadan": 56,
+        "tinggiBadan": 160,
+        "kategoriKondisi": "UMUM",
+        "alergi": "seafood, udang",
+        "pantanganMedis": "",
+        "nutrisi": {
+          "lifeStage": "adult19Plus",
+          "calories": 1900,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 237.5
+          },
+          "protein": {
+            "percent": 20,
+            "grams": 95.0
+          },
+          "fat": {
+            "percent": 30,
+            "grams": 63.3
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 21.9,
+          "statusNutrisi": "Normal"
+        }
+      },
+      "alergi": "seafood, udang",
+      "pantangan": "",
+      "target_kkal": 1900,
+      "target_makro": {
+        "protein_g": 95.0,
+        "fat_g": 63.3,
+        "carbs_g": 237.5
+      },
+      "aktual": {
+        "kalori": 2092.0,
+        "protein": 104.5,
+        "lemak": 19.0,
+        "karbo": 390.0,
+        "cakupan_pct": 110.1
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "1",
+              "nama": "Organic Brown Rice",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 220.0,
+              "protein": 6.0,
+              "lemak": 2.0,
+              "karbo": 46.0,
+              "skor": 96.4,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "19",
+              "nama": "Lentils",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 116.0,
+              "protein": 9.0,
+              "lemak": 0.0,
+              "karbo": 20.0,
+              "skor": 99.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "21",
+              "nama": "Fuji Apples",
+              "peran": "buah/sayur",
+              "jenis": "fruit",
+              "qty": 2,
+              "kalori": 104.0,
+              "protein": 0.0,
+              "lemak": 0.0,
+              "karbo": 28.0,
+              "skor": 48.7,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 440.0,
+          "total_protein": 15.0,
+          "total_lemak": 2.0,
+          "total_karbo": 94.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "45",
+              "nama": "Ajwa Dates",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 277.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 75.0,
+              "skor": 54.1,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 277.0,
+          "total_protein": 2.0,
+          "total_lemak": 0.0,
+          "total_karbo": 75.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "13",
+              "nama": "Oatmeal",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 300.0,
+              "protein": 10.0,
+              "lemak": 6.0,
+              "karbo": 54.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "48",
+              "nama": "Kidney Beans",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 333.0,
+              "protein": 24.0,
+              "lemak": 1.0,
+              "karbo": 60.0,
+              "skor": 99.5,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 172.0,
+              "protein": 4.0,
+              "lemak": 0.0,
+              "karbo": 40.0,
+              "skor": 49.9,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 805.0,
+          "total_protein": 38.0,
+          "total_lemak": 7.0,
+          "total_karbo": 154.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "43",
+              "nama": "Strawberry Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 2,
+              "kalori": 190.0,
+              "protein": 8.0,
+              "lemak": 2.0,
+              "karbo": 32.0,
+              "skor": 51.4,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 190.0,
+          "total_protein": 8.0,
+          "total_lemak": 2.0,
+          "total_karbo": 32.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "23",
+              "nama": "Whole Wheat Bread",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 160.0,
+              "protein": 8.0,
+              "lemak": 2.0,
+              "karbo": 28.0,
+              "skor": 100.0,
+              "alergen": "gluten"
+            },
+            {
+              "produk_id": "2",
+              "nama": "Fresh Chicken Breast",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 165.0,
+              "protein": 31.0,
+              "lemak": 4.0,
+              "karbo": 0.0,
+              "skor": 93.8,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "62",
+              "nama": "Pureed Spinach Soup",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 55.0,
+              "protein": 2.5,
+              "lemak": 2.0,
+              "karbo": 7.0,
+              "skor": 52.7,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 380.0,
+          "total_protein": 41.5,
+          "total_lemak": 8.0,
+          "total_karbo": 35.0
+        }
+      },
+      "pelengkap": [
+        "Honey",
+        "Almonds",
+        "Extra Virgin Olive Oil"
+      ],
+      "alergi_terdeteksi": [
+        "cumi",
+        "ikan",
+        "kepiting",
+        "kerang",
+        "lobster",
+        "udang"
+      ],
+      "pantangan_terdeteksi": [],
+      "kandidat_aman": 57,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "U-03",
+      "grup": "UMUM",
+      "tipe_batasan": "2b. Alergi Saja (Multi-alergen: Susu & Gluten)",
+      "deskripsi": "Lansia Overweight (P, 68 th, 60 kg/152 cm, BMI 26.0)",
+      "input_profil": {
+        "userId": "konsul-u03",
+        "tanggal": "2026-12-01",
+        "umur": 68,
+        "jenisKelamin": "PEREMPUAN",
+        "beratBadan": 60,
+        "tinggiBadan": 152,
+        "kategoriKondisi": "UMUM",
+        "alergi": "susu, gluten",
+        "pantanganMedis": "",
+        "nutrisi": {
+          "lifeStage": "adult19Plus",
+          "calories": 1600,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 200.0
+          },
+          "protein": {
+            "percent": 20,
+            "grams": 80.0
+          },
+          "fat": {
+            "percent": 30,
+            "grams": 53.3
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 26.0,
+          "statusNutrisi": "Overweight"
+        }
+      },
+      "alergi": "susu, gluten",
+      "pantangan": "",
+      "target_kkal": 1600,
+      "target_makro": {
+        "protein_g": 80.0,
+        "fat_g": 53.3,
+        "carbs_g": 200.0
+      },
+      "aktual": {
+        "kalori": 1736.0,
+        "protein": 97.0,
+        "lemak": 20.0,
+        "karbo": 310.0,
+        "cakupan_pct": 108.5
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "1",
+              "nama": "Organic Brown Rice",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 220.0,
+              "protein": 6.0,
+              "lemak": 2.0,
+              "karbo": 46.0,
+              "skor": 97.3,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "19",
+              "nama": "Lentils",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 116.0,
+              "protein": 9.0,
+              "lemak": 0.0,
+              "karbo": 20.0,
+              "skor": 99.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "buah/sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 86.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 20.0,
+              "skor": 83.8,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 422.0,
+          "total_protein": 17.0,
+          "total_lemak": 2.0,
+          "total_karbo": 86.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "16",
+              "nama": "Banana",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 2,
+              "kalori": 178.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 46.0,
+              "skor": 48.7,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 178.0,
+          "total_protein": 2.0,
+          "total_lemak": 0.0,
+          "total_karbo": 46.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "13",
+              "nama": "Oatmeal",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 300.0,
+              "protein": 10.0,
+              "lemak": 6.0,
+              "karbo": 54.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "2",
+              "nama": "Fresh Chicken Breast",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 165.0,
+              "protein": 31.0,
+              "lemak": 4.0,
+              "karbo": 0.0,
+              "skor": 91.9,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "62",
+              "nama": "Pureed Spinach Soup",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 110.0,
+              "protein": 5.0,
+              "lemak": 4.0,
+              "karbo": 14.0,
+              "skor": 33.2,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 575.0,
+          "total_protein": 46.0,
+          "total_lemak": 14.0,
+          "total_karbo": 68.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "45",
+              "nama": "Ajwa Dates",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 277.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 75.0,
+              "skor": 24.5,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 277.0,
+          "total_protein": 2.0,
+          "total_lemak": 0.0,
+          "total_karbo": 75.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "18",
+              "nama": "Quinoa",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 120.0,
+              "protein": 4.0,
+              "lemak": 2.0,
+              "karbo": 21.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "42",
+              "nama": "Tilapia Fish",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 96.0,
+              "protein": 20.0,
+              "lemak": 2.0,
+              "karbo": 0.0,
+              "skor": 97.6,
+              "alergen": "ikan"
+            },
+            {
+              "produk_id": "17",
+              "nama": "Broccoli",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 68.0,
+              "protein": 6.0,
+              "lemak": 0.0,
+              "karbo": 14.0,
+              "skor": 49.4,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 284.0,
+          "total_protein": 30.0,
+          "total_lemak": 4.0,
+          "total_karbo": 35.0
+        }
+      },
+      "pelengkap": [
+        "Honey",
+        "Almonds",
+        "Extra Virgin Olive Oil"
+      ],
+      "alergi_terdeteksi": [
+        "gluten",
+        "susu"
+      ],
+      "pantangan_terdeteksi": [],
+      "kandidat_aman": 54,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "U-04",
+      "grup": "UMUM",
+      "tipe_batasan": "3a. Pantangan Saja (Maag / GERD & Pedas)",
+      "deskripsi": "Dewasa Normal (P, 36 th, 57 kg/159 cm, BMI 22.5)",
+      "input_profil": {
+        "userId": "konsul-u04",
+        "tanggal": "2026-12-01",
+        "umur": 36,
+        "jenisKelamin": "PEREMPUAN",
+        "beratBadan": 57,
+        "tinggiBadan": 159,
+        "kategoriKondisi": "UMUM",
+        "alergi": "",
+        "pantanganMedis": "maag, asam lambung, pedas",
+        "nutrisi": {
+          "lifeStage": "adult19Plus",
+          "calories": 1900,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 237.5
+          },
+          "protein": {
+            "percent": 20,
+            "grams": 95.0
+          },
+          "fat": {
+            "percent": 30,
+            "grams": 63.3
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 22.5,
+          "statusNutrisi": "Normal"
+        }
+      },
+      "alergi": "",
+      "pantangan": "maag, asam lambung, pedas",
+      "target_kkal": 1900,
+      "target_makro": {
+        "protein_g": 95.0,
+        "fat_g": 63.3,
+        "carbs_g": 237.5
+      },
+      "aktual": {
+        "kalori": 1932.0,
+        "protein": 108.2,
+        "lemak": 21.7,
+        "karbo": 341.0,
+        "cakupan_pct": 101.7
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "13",
+              "nama": "Oatmeal",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 150.0,
+              "protein": 5.0,
+              "lemak": 3.0,
+              "karbo": 27.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "42",
+              "nama": "Tilapia Fish",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 2,
+              "kalori": 192.0,
+              "protein": 40.0,
+              "lemak": 4.0,
+              "karbo": 0.0,
+              "skor": 94.5,
+              "alergen": "ikan"
+            },
+            {
+              "produk_id": "63",
+              "nama": "Applesauce",
+              "peran": "buah/sayur",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 68.0,
+              "protein": 0.2,
+              "lemak": 0.2,
+              "karbo": 18.0,
+              "skor": 47.1,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 410.0,
+          "total_protein": 45.2,
+          "total_lemak": 7.2,
+          "total_karbo": 45.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "43",
+              "nama": "Strawberry Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 2,
+              "kalori": 190.0,
+              "protein": 8.0,
+              "lemak": 2.0,
+              "karbo": 32.0,
+              "skor": 51.4,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 190.0,
+          "total_protein": 8.0,
+          "total_lemak": 2.0,
+          "total_karbo": 32.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "18",
+              "nama": "Quinoa",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 240.0,
+              "protein": 8.0,
+              "lemak": 4.0,
+              "karbo": 42.0,
+              "skor": 97.9,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "44",
+              "nama": "Mung Beans",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 347.0,
+              "protein": 24.0,
+              "lemak": 1.0,
+              "karbo": 63.0,
+              "skor": 99.5,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 172.0,
+              "protein": 4.0,
+              "lemak": 0.0,
+              "karbo": 40.0,
+              "skor": 49.8,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 759.0,
+          "total_protein": 36.0,
+          "total_lemak": 5.0,
+          "total_karbo": 145.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "45",
+              "nama": "Ajwa Dates",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 277.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 75.0,
+              "skor": 54.1,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 277.0,
+          "total_protein": 2.0,
+          "total_lemak": 0.0,
+          "total_karbo": 75.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "58",
+              "nama": "Strained Rice Porridge",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 120.0,
+              "protein": 2.5,
+              "lemak": 0.5,
+              "karbo": 26.0,
+              "skor": 96.6,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "27",
+              "nama": "Edamame",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 121.0,
+              "protein": 12.0,
+              "lemak": 5.0,
+              "karbo": 11.0,
+              "skor": 85.9,
+              "alergen": "kedelai"
+            },
+            {
+              "produk_id": "62",
+              "nama": "Pureed Spinach Soup",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 55.0,
+              "protein": 2.5,
+              "lemak": 2.0,
+              "karbo": 7.0,
+              "skor": 52.7,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 296.0,
+          "total_protein": 17.0,
+          "total_lemak": 7.5,
+          "total_karbo": 44.0
+        }
+      },
+      "pelengkap": [
+        "Honey",
+        "Almonds",
+        "Extra Virgin Olive Oil"
+      ],
+      "alergi_terdeteksi": [],
+      "pantangan_terdeteksi": [
+        "maag",
+        "pedas"
+      ],
+      "kandidat_aman": 51,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "U-05",
+      "grup": "UMUM",
+      "tipe_batasan": "3b. Pantangan Saja (Diabetes & Kolesterol Tinggi)",
+      "deskripsi": "Dewasa Overweight (L, 54 th, 80 kg/169 cm, BMI 28.0)",
+      "input_profil": {
+        "userId": "konsul-u05",
+        "tanggal": "2026-12-01",
+        "umur": 54,
+        "jenisKelamin": "LAKI_LAKI",
+        "beratBadan": 80,
+        "tinggiBadan": 169,
+        "kategoriKondisi": "UMUM",
+        "alergi": "",
+        "pantanganMedis": "diabetes, kolesterol tinggi",
+        "nutrisi": {
+          "lifeStage": "adult19Plus",
+          "calories": 1950,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 243.8
+          },
+          "protein": {
+            "percent": 20,
+            "grams": 97.5
+          },
+          "fat": {
+            "percent": 30,
+            "grams": 65.0
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 28.0,
+          "statusNutrisi": "Overweight"
+        }
+      },
+      "alergi": "",
+      "pantangan": "diabetes, kolesterol tinggi",
+      "target_kkal": 1950,
+      "target_makro": {
+        "protein_g": 97.5,
+        "fat_g": 65.0,
+        "carbs_g": 243.8
+      },
+      "aktual": {
+        "kalori": 1843.0,
+        "protein": 116.6,
+        "lemak": 23.1,
+        "karbo": 298.0,
+        "cakupan_pct": 94.5
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "18",
+              "nama": "Quinoa",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 240.0,
+              "protein": 8.0,
+              "lemak": 4.0,
+              "karbo": 42.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "19",
+              "nama": "Lentils",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 116.0,
+              "protein": 9.0,
+              "lemak": 0.0,
+              "karbo": 20.0,
+              "skor": 99.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "16",
+              "nama": "Banana",
+              "peran": "buah/sayur",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 89.0,
+              "protein": 1.0,
+              "lemak": 0.0,
+              "karbo": 23.0,
+              "skor": 49.0,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 445.0,
+          "total_protein": 18.0,
+          "total_lemak": 4.0,
+          "total_karbo": 85.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "43",
+              "nama": "Strawberry Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 2,
+              "kalori": 190.0,
+              "protein": 8.0,
+              "lemak": 2.0,
+              "karbo": 32.0,
+              "skor": 30.4,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 190.0,
+          "total_protein": 8.0,
+          "total_lemak": 2.0,
+          "total_karbo": 32.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "13",
+              "nama": "Oatmeal",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 300.0,
+              "protein": 10.0,
+              "lemak": 6.0,
+              "karbo": 54.0,
+              "skor": 97.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "2",
+              "nama": "Fresh Chicken Breast",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 165.0,
+              "protein": 31.0,
+              "lemak": 4.0,
+              "karbo": 0.0,
+              "skor": 89.4,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 172.0,
+              "protein": 4.0,
+              "lemak": 0.0,
+              "karbo": 40.0,
+              "skor": 49.8,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 637.0,
+          "total_protein": 45.0,
+          "total_lemak": 10.0,
+          "total_karbo": 94.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "63",
+              "nama": "Applesauce",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 3,
+              "kalori": 204.0,
+              "protein": 0.6,
+              "lemak": 0.6,
+              "karbo": 54.0,
+              "skor": 3.9,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 204.0,
+          "total_protein": 0.6,
+          "total_lemak": 0.6,
+          "total_karbo": 54.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "58",
+              "nama": "Strained Rice Porridge",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 120.0,
+              "protein": 2.5,
+              "lemak": 0.5,
+              "karbo": 26.0,
+              "skor": 97.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "42",
+              "nama": "Tilapia Fish",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 2,
+              "kalori": 192.0,
+              "protein": 40.0,
+              "lemak": 4.0,
+              "karbo": 0.0,
+              "skor": 96.8,
+              "alergen": "ikan"
+            },
+            {
+              "produk_id": "62",
+              "nama": "Pureed Spinach Soup",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 55.0,
+              "protein": 2.5,
+              "lemak": 2.0,
+              "karbo": 7.0,
+              "skor": 54.0,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 367.0,
+          "total_protein": 45.0,
+          "total_lemak": 6.5,
+          "total_karbo": 33.0
+        }
+      },
+      "pelengkap": [
+        "Almonds",
+        "Extra Virgin Olive Oil",
+        "Red Onion"
+      ],
+      "alergi_terdeteksi": [],
+      "pantangan_terdeteksi": [
+        "kolesterol",
+        "manis"
+      ],
+      "kandidat_aman": 53,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "U-06",
+      "grup": "UMUM",
+      "tipe_batasan": "4. Alergi + Pantangan (Keduanya)",
+      "deskripsi": "Dewasa Obese (L, 48 th, 88 kg/170 cm, BMI 30.4)",
+      "input_profil": {
+        "userId": "konsul-u06",
+        "tanggal": "2026-12-01",
+        "umur": 48,
+        "jenisKelamin": "LAKI_LAKI",
+        "beratBadan": 88,
+        "tinggiBadan": 170,
+        "kategoriKondisi": "UMUM",
+        "alergi": "kacang, telur",
+        "pantanganMedis": "hipertensi, kolesterol tinggi, makanan manis",
+        "nutrisi": {
+          "lifeStage": "adult19Plus",
+          "calories": 1850,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 231.2
+          },
+          "protein": {
+            "percent": 20,
+            "grams": 92.5
+          },
+          "fat": {
+            "percent": 30,
+            "grams": 61.7
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 30.4,
+          "statusNutrisi": "Obese"
+        }
+      },
+      "alergi": "kacang, telur",
+      "pantangan": "hipertensi, kolesterol tinggi, makanan manis",
+      "target_kkal": 1850,
+      "target_makro": {
+        "protein_g": 92.5,
+        "fat_g": 61.7,
+        "carbs_g": 231.2
+      },
+      "aktual": {
+        "kalori": 1783.0,
+        "protein": 123.1,
+        "lemak": 25.4,
+        "karbo": 271.0,
+        "cakupan_pct": 96.4
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "23",
+              "nama": "Whole Wheat Bread",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 3,
+              "kalori": 240.0,
+              "protein": 12.0,
+              "lemak": 3.0,
+              "karbo": 42.0,
+              "skor": 99.3,
+              "alergen": "gluten"
+            },
+            {
+              "produk_id": "27",
+              "nama": "Edamame",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 121.0,
+              "protein": 12.0,
+              "lemak": 5.0,
+              "karbo": 11.0,
+              "skor": 86.7,
+              "alergen": "kedelai"
+            },
+            {
+              "produk_id": "54",
+              "nama": "Fresh Apple Juice",
+              "peran": "buah/sayur",
+              "jenis": "fruit",
+              "qty": 2,
+              "kalori": 120.0,
+              "protein": 0.6,
+              "lemak": 0.4,
+              "karbo": 28.0,
+              "skor": 48.2,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 481.0,
+          "total_protein": 24.6,
+          "total_lemak": 8.4,
+          "total_karbo": 81.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "43",
+              "nama": "Strawberry Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 2,
+              "kalori": 190.0,
+              "protein": 8.0,
+              "lemak": 2.0,
+              "karbo": 32.0,
+              "skor": 51.1,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 190.0,
+          "total_protein": 8.0,
+          "total_lemak": 2.0,
+          "total_karbo": 32.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "18",
+              "nama": "Quinoa",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 240.0,
+              "protein": 8.0,
+              "lemak": 4.0,
+              "karbo": 42.0,
+              "skor": 98.6,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "2",
+              "nama": "Fresh Chicken Breast",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 165.0,
+              "protein": 31.0,
+              "lemak": 4.0,
+              "karbo": 0.0,
+              "skor": 92.5,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 172.0,
+              "protein": 4.0,
+              "lemak": 0.0,
+              "karbo": 40.0,
+              "skor": 50.0,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 577.0,
+          "total_protein": 43.0,
+          "total_lemak": 8.0,
+          "total_karbo": 82.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "16",
+              "nama": "Banana",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 2,
+              "kalori": 178.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 46.0,
+              "skor": 13.6,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 178.0,
+          "total_protein": 2.0,
+          "total_lemak": 0.0,
+          "total_karbo": 46.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "1",
+              "nama": "Organic Brown Rice",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 110.0,
+              "protein": 3.0,
+              "lemak": 1.0,
+              "karbo": 23.0,
+              "skor": 97.6,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "42",
+              "nama": "Tilapia Fish",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 2,
+              "kalori": 192.0,
+              "protein": 40.0,
+              "lemak": 4.0,
+              "karbo": 0.0,
+              "skor": 97.6,
+              "alergen": "ikan"
+            },
+            {
+              "produk_id": "62",
+              "nama": "Pureed Spinach Soup",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 55.0,
+              "protein": 2.5,
+              "lemak": 2.0,
+              "karbo": 7.0,
+              "skor": 55.7,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 357.0,
+          "total_protein": 45.5,
+          "total_lemak": 7.0,
+          "total_karbo": 30.0
+        }
+      },
+      "pelengkap": [
+        "Extra Virgin Olive Oil",
+        "Red Onion",
+        "Avocado"
+      ],
+      "alergi_terdeteksi": [
+        "kacang",
+        "polong",
+        "telur"
+      ],
+      "pantangan_terdeteksi": [
+        "kolesterol",
+        "manis",
+        "rendah_garam"
+      ],
+      "kandidat_aman": 48,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "H-01",
+      "grup": "IBU_HAMIL",
+      "tipe_batasan": "1. Tanpa Alergi & Tanpa Pantangan (Trimester 1)",
+      "deskripsi": "Ibu Hamil 10 minggu (P, 27 th, 56 kg/160 cm, Normal)",
+      "input_profil": {
+        "userId": "konsul-h01",
+        "tanggal": "2026-12-01",
+        "umur": 27,
+        "jenisKelamin": "PEREMPUAN",
+        "beratBadan": 56,
+        "tinggiBadan": 160,
+        "kategoriKondisi": "IBU_HAMIL",
+        "usiaKehamilanMinggu": 10,
+        "alergi": "",
+        "pantanganMedis": "",
+        "nutrisi": {
+          "lifeStage": "pregnantAdult",
+          "calories": 2100,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 262.5
+          },
+          "protein": {
+            "percent": 20,
+            "grams": 105.0
+          },
+          "fat": {
+            "percent": 30,
+            "grams": 70.0
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 21.9,
+          "statusNutrisi": "Normal"
+        }
+      },
+      "alergi": "",
+      "pantangan": "",
+      "target_kkal": 2100,
+      "target_makro": {
+        "protein_g": 105.0,
+        "fat_g": 70.0,
+        "carbs_g": 262.5
+      },
+      "aktual": {
+        "kalori": 2556.0,
+        "protein": 120.0,
+        "lemak": 33.0,
+        "karbo": 462.0,
+        "cakupan_pct": 121.7
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "13",
+              "nama": "Oatmeal",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 300.0,
+              "protein": 10.0,
+              "lemak": 6.0,
+              "karbo": 54.0,
+              "skor": 99.5,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "19",
+              "nama": "Lentils",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 2,
+              "kalori": 232.0,
+              "protein": 18.0,
+              "lemak": 0.0,
+              "karbo": 40.0,
+              "skor": 97.2,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "16",
+              "nama": "Banana",
+              "peran": "buah/sayur",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 89.0,
+              "protein": 1.0,
+              "lemak": 0.0,
+              "karbo": 23.0,
+              "skor": 47.6,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 621.0,
+          "total_protein": 29.0,
+          "total_lemak": 6.0,
+          "total_karbo": 117.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "45",
+              "nama": "Ajwa Dates",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 277.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 75.0,
+              "skor": 71.0,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 277.0,
+          "total_protein": 2.0,
+          "total_lemak": 0.0,
+          "total_karbo": 75.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "18",
+              "nama": "Quinoa",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 3,
+              "kalori": 360.0,
+              "protein": 12.0,
+              "lemak": 6.0,
+              "karbo": 63.0,
+              "skor": 94.5,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "48",
+              "nama": "Kidney Beans",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 333.0,
+              "protein": 24.0,
+              "lemak": 1.0,
+              "karbo": 60.0,
+              "skor": 99.6,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 172.0,
+              "protein": 4.0,
+              "lemak": 0.0,
+              "karbo": 40.0,
+              "skor": 50.6,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 865.0,
+          "total_protein": 40.0,
+          "total_lemak": 7.0,
+          "total_karbo": 163.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "38",
+              "nama": "Baked Potato Chips",
+              "peran": "selingan",
+              "jenis": "snack",
+              "qty": 1,
+              "kalori": 400.0,
+              "protein": 4.0,
+              "lemak": 14.0,
+              "karbo": 65.0,
+              "skor": 45.5,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 400.0,
+          "total_protein": 4.0,
+          "total_lemak": 14.0,
+          "total_karbo": 65.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "23",
+              "nama": "Whole Wheat Bread",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 160.0,
+              "protein": 8.0,
+              "lemak": 2.0,
+              "karbo": 28.0,
+              "skor": 95.8,
+              "alergen": "gluten"
+            },
+            {
+              "produk_id": "2",
+              "nama": "Fresh Chicken Breast",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 165.0,
+              "protein": 31.0,
+              "lemak": 4.0,
+              "karbo": 0.0,
+              "skor": 94.6,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "17",
+              "nama": "Broccoli",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 68.0,
+              "protein": 6.0,
+              "lemak": 0.0,
+              "karbo": 14.0,
+              "skor": 37.1,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 393.0,
+          "total_protein": 45.0,
+          "total_lemak": 6.0,
+          "total_karbo": 42.0
+        }
+      },
+      "pelengkap": [
+        "Honey",
+        "Almonds",
+        "Extra Virgin Olive Oil"
+      ],
+      "alergi_terdeteksi": [],
+      "pantangan_terdeteksi": [],
+      "kandidat_aman": 60,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "H-02",
+      "grup": "IBU_HAMIL",
+      "tipe_batasan": "2. Alergi Saja (Trimester 3)",
+      "deskripsi": "Ibu Hamil 32 minggu (P, 28 th, 68 kg/162 cm, Overweight)",
+      "input_profil": {
+        "userId": "konsul-h02",
+        "tanggal": "2026-12-01",
+        "umur": 28,
+        "jenisKelamin": "PEREMPUAN",
+        "beratBadan": 68,
+        "tinggiBadan": 162,
+        "kategoriKondisi": "IBU_HAMIL",
+        "usiaKehamilanMinggu": 32,
+        "alergi": "seafood, susu",
+        "pantanganMedis": "",
+        "nutrisi": {
+          "lifeStage": "pregnantAdult",
+          "calories": 2450,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 306.2
+          },
+          "protein": {
+            "percent": 20,
+            "grams": 122.5
+          },
+          "fat": {
+            "percent": 30,
+            "grams": 81.7
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 25.9,
+          "statusNutrisi": "Overweight"
+        }
+      },
+      "alergi": "seafood, susu",
+      "pantangan": "",
+      "target_kkal": 2450,
+      "target_makro": {
+        "protein_g": 122.5,
+        "fat_g": 81.7,
+        "carbs_g": 306.2
+      },
+      "aktual": {
+        "kalori": 2732.0,
+        "protein": 154.0,
+        "lemak": 51.0,
+        "karbo": 427.0,
+        "cakupan_pct": 111.5
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "13",
+              "nama": "Oatmeal",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 300.0,
+              "protein": 10.0,
+              "lemak": 6.0,
+              "karbo": 54.0,
+              "skor": 99.6,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "19",
+              "nama": "Lentils",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 2,
+              "kalori": 232.0,
+              "protein": 18.0,
+              "lemak": 0.0,
+              "karbo": 40.0,
+              "skor": 97.7,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "16",
+              "nama": "Banana",
+              "peran": "buah/sayur",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 89.0,
+              "protein": 1.0,
+              "lemak": 0.0,
+              "karbo": 23.0,
+              "skor": 46.1,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 621.0,
+          "total_protein": 29.0,
+          "total_lemak": 6.0,
+          "total_karbo": 117.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "45",
+              "nama": "Ajwa Dates",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 277.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 75.0,
+              "skor": 65.8,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 277.0,
+          "total_protein": 2.0,
+          "total_lemak": 0.0,
+          "total_karbo": 75.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "18",
+              "nama": "Quinoa",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 3,
+              "kalori": 360.0,
+              "protein": 12.0,
+              "lemak": 6.0,
+              "karbo": 63.0,
+              "skor": 55.3,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "2",
+              "nama": "Fresh Chicken Breast",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 2,
+              "kalori": 330.0,
+              "protein": 62.0,
+              "lemak": 8.0,
+              "karbo": 0.0,
+              "skor": 95.3,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 172.0,
+              "protein": 4.0,
+              "lemak": 0.0,
+              "karbo": 40.0,
+              "skor": 50.4,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 862.0,
+          "total_protein": 78.0,
+          "total_lemak": 14.0,
+          "total_karbo": 103.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "38",
+              "nama": "Baked Potato Chips",
+              "peran": "selingan",
+              "jenis": "snack",
+              "qty": 1,
+              "kalori": 400.0,
+              "protein": 4.0,
+              "lemak": 14.0,
+              "karbo": 65.0,
+              "skor": 17.4,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 400.0,
+          "total_protein": 4.0,
+          "total_lemak": 14.0,
+          "total_karbo": 65.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "1",
+              "nama": "Organic Brown Rice",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 220.0,
+              "protein": 6.0,
+              "lemak": 2.0,
+              "karbo": 46.0,
+              "skor": 94.4,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "24",
+              "nama": "Lean Beef Mince",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 250.0,
+              "protein": 26.0,
+              "lemak": 15.0,
+              "karbo": 0.0,
+              "skor": 79.7,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "17",
+              "nama": "Broccoli",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 3,
+              "kalori": 102.0,
+              "protein": 9.0,
+              "lemak": 0.0,
+              "karbo": 21.0,
+              "skor": 34.1,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 572.0,
+          "total_protein": 41.0,
+          "total_lemak": 17.0,
+          "total_karbo": 67.0
+        }
+      },
+      "pelengkap": [
+        "Honey",
+        "Almonds",
+        "Extra Virgin Olive Oil"
+      ],
+      "alergi_terdeteksi": [
+        "cumi",
+        "ikan",
+        "kepiting",
+        "kerang",
+        "lobster",
+        "susu",
+        "udang"
+      ],
+      "pantangan_terdeteksi": [],
+      "kandidat_aman": 52,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "H-03",
+      "grup": "IBU_HAMIL",
+      "tipe_batasan": "3. Pantangan Saja (Trimester 2)",
+      "deskripsi": "Ibu Hamil 20 minggu (P, 30 th, 64 kg/158 cm, Overweight)",
+      "input_profil": {
+        "userId": "konsul-h03",
+        "tanggal": "2026-12-01",
+        "umur": 30,
+        "jenisKelamin": "PEREMPUAN",
+        "beratBadan": 64,
+        "tinggiBadan": 158,
+        "kategoriKondisi": "IBU_HAMIL",
+        "usiaKehamilanMinggu": 20,
+        "alergi": "",
+        "pantanganMedis": "pedas, makanan manis, hipertensi",
+        "nutrisi": {
+          "lifeStage": "pregnantAdult",
+          "calories": 2300,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 287.5
+          },
+          "protein": {
+            "percent": 20,
+            "grams": 115.0
+          },
+          "fat": {
+            "percent": 30,
+            "grams": 76.7
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 25.6,
+          "statusNutrisi": "Overweight"
+        }
+      },
+      "alergi": "",
+      "pantangan": "pedas, makanan manis, hipertensi",
+      "target_kkal": 2300,
+      "target_makro": {
+        "protein_g": 115.0,
+        "fat_g": 76.7,
+        "carbs_g": 287.5
+      },
+      "aktual": {
+        "kalori": 2650.0,
+        "protein": 146.0,
+        "lemak": 36.0,
+        "karbo": 447.0,
+        "cakupan_pct": 115.2
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "13",
+              "nama": "Oatmeal",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 300.0,
+              "protein": 10.0,
+              "lemak": 6.0,
+              "karbo": 54.0,
+              "skor": 99.6,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "19",
+              "nama": "Lentils",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 2,
+              "kalori": 232.0,
+              "protein": 18.0,
+              "lemak": 0.0,
+              "karbo": 40.0,
+              "skor": 97.7,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "16",
+              "nama": "Banana",
+              "peran": "buah/sayur",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 89.0,
+              "protein": 1.0,
+              "lemak": 0.0,
+              "karbo": 23.0,
+              "skor": 47.2,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 621.0,
+          "total_protein": 29.0,
+          "total_lemak": 6.0,
+          "total_karbo": 117.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "43",
+              "nama": "Strawberry Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 2,
+              "kalori": 190.0,
+              "protein": 8.0,
+              "lemak": 2.0,
+              "karbo": 32.0,
+              "skor": 29.1,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 190.0,
+          "total_protein": 8.0,
+          "total_lemak": 2.0,
+          "total_karbo": 32.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "23",
+              "nama": "Whole Wheat Bread",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 5,
+              "kalori": 400.0,
+              "protein": 20.0,
+              "lemak": 5.0,
+              "karbo": 70.0,
+              "skor": 62.9,
+              "alergen": "gluten"
+            },
+            {
+              "produk_id": "48",
+              "nama": "Kidney Beans",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 333.0,
+              "protein": 24.0,
+              "lemak": 1.0,
+              "karbo": 60.0,
+              "skor": 95.2,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 172.0,
+              "protein": 4.0,
+              "lemak": 0.0,
+              "karbo": 40.0,
+              "skor": 50.7,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 905.0,
+          "total_protein": 48.0,
+          "total_lemak": 6.0,
+          "total_karbo": 170.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "38",
+              "nama": "Baked Potato Chips",
+              "peran": "selingan",
+              "jenis": "snack",
+              "qty": 1,
+              "kalori": 400.0,
+              "protein": 4.0,
+              "lemak": 14.0,
+              "karbo": 65.0,
+              "skor": 18.8,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 400.0,
+          "total_protein": 4.0,
+          "total_lemak": 14.0,
+          "total_karbo": 65.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "18",
+              "nama": "Quinoa",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 240.0,
+              "protein": 8.0,
+              "lemak": 4.0,
+              "karbo": 42.0,
+              "skor": 99.6,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "42",
+              "nama": "Tilapia Fish",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 2,
+              "kalori": 192.0,
+              "protein": 40.0,
+              "lemak": 4.0,
+              "karbo": 0.0,
+              "skor": 91.6,
+              "alergen": "ikan"
+            },
+            {
+              "produk_id": "17",
+              "nama": "Broccoli",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 3,
+              "kalori": 102.0,
+              "protein": 9.0,
+              "lemak": 0.0,
+              "karbo": 21.0,
+              "skor": 35.7,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 534.0,
+          "total_protein": 57.0,
+          "total_lemak": 8.0,
+          "total_karbo": 63.0
+        }
+      },
+      "pelengkap": [
+        "Almonds",
+        "Extra Virgin Olive Oil",
+        "Red Onion"
+      ],
+      "alergi_terdeteksi": [],
+      "pantangan_terdeteksi": [
+        "manis",
+        "pedas",
+        "rendah_garam"
+      ],
+      "kandidat_aman": 54,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "H-04",
+      "grup": "IBU_HAMIL",
+      "tipe_batasan": "4. Alergi + Pantangan (Trimester 2, Underweight)",
+      "deskripsi": "Ibu Hamil 24 minggu (P, 24 th, 46 kg/160 cm, Underweight)",
+      "input_profil": {
+        "userId": "konsul-h04",
+        "tanggal": "2026-12-01",
+        "umur": 24,
+        "jenisKelamin": "PEREMPUAN",
+        "beratBadan": 46,
+        "tinggiBadan": 160,
+        "kategoriKondisi": "IBU_HAMIL",
+        "usiaKehamilanMinggu": 24,
+        "alergi": "telur, kacang",
+        "pantanganMedis": "maag, gorengan",
+        "nutrisi": {
+          "lifeStage": "pregnantAdult",
+          "calories": 2400,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 300.0
+          },
+          "protein": {
+            "percent": 20,
+            "grams": 120.0
+          },
+          "fat": {
+            "percent": 30,
+            "grams": 80.0
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 18.0,
+          "statusNutrisi": "Underweight"
+        }
+      },
+      "alergi": "telur, kacang",
+      "pantangan": "maag, gorengan",
+      "target_kkal": 2400,
+      "target_makro": {
+        "protein_g": 120.0,
+        "fat_g": 80.0,
+        "carbs_g": 300.0
+      },
+      "aktual": {
+        "kalori": 2570.0,
+        "protein": 161.0,
+        "lemak": 46.0,
+        "karbo": 401.0,
+        "cakupan_pct": 107.1
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "13",
+              "nama": "Oatmeal",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 300.0,
+              "protein": 10.0,
+              "lemak": 6.0,
+              "karbo": 54.0,
+              "skor": 99.3,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "27",
+              "nama": "Edamame",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 2,
+              "kalori": 242.0,
+              "protein": 24.0,
+              "lemak": 10.0,
+              "karbo": 22.0,
+              "skor": 81.8,
+              "alergen": "kedelai"
+            },
+            {
+              "produk_id": "16",
+              "nama": "Banana",
+              "peran": "buah/sayur",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 89.0,
+              "protein": 1.0,
+              "lemak": 0.0,
+              "karbo": 23.0,
+              "skor": 44.9,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 631.0,
+          "total_protein": 35.0,
+          "total_lemak": 16.0,
+          "total_karbo": 99.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "45",
+              "nama": "Ajwa Dates",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 277.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 75.0,
+              "skor": 61.8,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 277.0,
+          "total_protein": 2.0,
+          "total_lemak": 0.0,
+          "total_karbo": 75.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "18",
+              "nama": "Quinoa",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 3,
+              "kalori": 360.0,
+              "protein": 12.0,
+              "lemak": 6.0,
+              "karbo": 63.0,
+              "skor": 48.3,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "2",
+              "nama": "Fresh Chicken Breast",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 2,
+              "kalori": 330.0,
+              "protein": 62.0,
+              "lemak": 8.0,
+              "karbo": 0.0,
+              "skor": 93.8,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 172.0,
+              "protein": 4.0,
+              "lemak": 0.0,
+              "karbo": 40.0,
+              "skor": 49.4,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 862.0,
+          "total_protein": 78.0,
+          "total_lemak": 14.0,
+          "total_karbo": 103.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "43",
+              "nama": "Strawberry Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 3,
+              "kalori": 285.0,
+              "protein": 12.0,
+              "lemak": 3.0,
+              "karbo": 48.0,
+              "skor": 17.2,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 285.0,
+          "total_protein": 12.0,
+          "total_lemak": 3.0,
+          "total_karbo": 48.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "1",
+              "nama": "Organic Brown Rice",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 220.0,
+              "protein": 6.0,
+              "lemak": 2.0,
+              "karbo": 46.0,
+              "skor": 91.1,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "11",
+              "nama": "Tempeh",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 193.0,
+              "protein": 19.0,
+              "lemak": 11.0,
+              "karbo": 9.0,
+              "skor": 81.3,
+              "alergen": "kedelai"
+            },
+            {
+              "produk_id": "17",
+              "nama": "Broccoli",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 3,
+              "kalori": 102.0,
+              "protein": 9.0,
+              "lemak": 0.0,
+              "karbo": 21.0,
+              "skor": 37.4,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 515.0,
+          "total_protein": 34.0,
+          "total_lemak": 13.0,
+          "total_karbo": 76.0
+        }
+      },
+      "pelengkap": [
+        "Honey",
+        "Palm Sugar",
+        "Avocado"
+      ],
+      "alergi_terdeteksi": [
+        "kacang",
+        "polong",
+        "telur"
+      ],
+      "pantangan_terdeteksi": [
+        "gorengan",
+        "maag"
+      ],
+      "kandidat_aman": 40,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "B-01",
+      "grup": "ANAK_BALITA",
+      "tipe_batasan": "1a. Tanpa Alergi & Tanpa Pantangan (MPASI 8 bln)",
+      "deskripsi": "Bayi 8 bulan (P, 8.2 kg/70 cm, Gizi Baik, HAZ -0.3, WHZ 0.1)",
+      "input_profil": {
+        "userId": "konsul-b01",
+        "tanggal": "2026-12-01",
+        "umur": 8,
+        "jenisKelamin": "PEREMPUAN",
+        "beratBadan": 8.2,
+        "tinggiBadan": 70,
+        "kategoriKondisi": "ANAK_BALITA",
+        "alergi": "",
+        "pantanganMedis": "",
+        "nutrisi": {
+          "lifeStage": "child1to3",
+          "calories": 700,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 87.5
+          },
+          "protein": {
+            "percent": 15,
+            "grams": 26.2
+          },
+          "fat": {
+            "percent": 35,
+            "grams": 27.2
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 16.7,
+          "haz": -0.3,
+          "whz": 0.1,
+          "statusNutrisi": "Gizi Baik"
+        }
+      },
+      "alergi": "",
+      "pantangan": "",
+      "target_kkal": 700,
+      "target_makro": {
+        "protein_g": 26.2,
+        "fat_g": 27.2,
+        "carbs_g": 87.5
+      },
+      "aktual": {
+        "kalori": 735.0,
+        "protein": 35.8,
+        "lemak": 11.0,
+        "karbo": 122.0,
+        "cakupan_pct": 105.0
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "56",
+              "nama": "Air Tajin Broth",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 100.0,
+              "protein": 2.0,
+              "lemak": 0.4,
+              "karbo": 22.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "3",
+              "nama": "Greek Yogurt",
+              "peran": "lauk",
+              "jenis": "dairy",
+              "qty": 1,
+              "kalori": 59.0,
+              "protein": 10.0,
+              "lemak": 0.0,
+              "karbo": 4.0,
+              "skor": 99.9,
+              "alergen": "susu"
+            },
+            {
+              "produk_id": "57",
+              "nama": "Strained Tomato Juice",
+              "peran": "buah/sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 25.0,
+              "protein": 1.0,
+              "lemak": 0.2,
+              "karbo": 5.0,
+              "skor": 48.2,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 184.0,
+          "total_protein": 13.0,
+          "total_lemak": 0.6,
+          "total_karbo": 31.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "30",
+              "nama": "Low Fat Milk",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 2,
+              "kalori": 84.0,
+              "protein": 6.0,
+              "lemak": 2.0,
+              "karbo": 10.0,
+              "skor": 47.7,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 84.0,
+          "total_protein": 6.0,
+          "total_lemak": 2.0,
+          "total_karbo": 10.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "58",
+              "nama": "Strained Rice Porridge",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 120.0,
+              "protein": 2.5,
+              "lemak": 0.5,
+              "karbo": 26.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "60",
+              "nama": "Pureed Tofu Soup",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 95.0,
+              "protein": 8.0,
+              "lemak": 4.0,
+              "karbo": 6.0,
+              "skor": 90.3,
+              "alergen": "kedelai"
+            },
+            {
+              "produk_id": "64",
+              "nama": "Mashed Pumpkin Puree",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 70.0,
+              "protein": 1.8,
+              "lemak": 1.5,
+              "karbo": 12.0,
+              "skor": 1.4,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 285.0,
+          "total_protein": 12.3,
+          "total_lemak": 6.0,
+          "total_karbo": 44.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "54",
+              "nama": "Fresh Apple Juice",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 60.0,
+              "protein": 0.3,
+              "lemak": 0.2,
+              "karbo": 14.0,
+              "skor": 5.1,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 60.0,
+          "total_protein": 0.3,
+          "total_lemak": 0.2,
+          "total_karbo": 14.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "55",
+              "nama": "Soy Milk",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 54.0,
+              "protein": 4.0,
+              "lemak": 2.0,
+              "karbo": 5.0,
+              "skor": 42.2,
+              "alergen": "kedelai"
+            },
+            {
+              "produk_id": "63",
+              "nama": "Applesauce",
+              "peran": "buah",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 68.0,
+              "protein": 0.2,
+              "lemak": 0.2,
+              "karbo": 18.0,
+              "skor": 0.1,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 122.0,
+          "total_protein": 4.2,
+          "total_lemak": 2.2,
+          "total_karbo": 23.0
+        }
+      },
+      "pelengkap": [
+        "Extra Virgin Olive Oil",
+        "Red Onion",
+        "Avocado"
+      ],
+      "alergi_terdeteksi": [],
+      "pantangan_terdeteksi": [],
+      "kandidat_aman": 16,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "B-02",
+      "grup": "ANAK_BALITA",
+      "tipe_batasan": "1b. Tanpa Alergi & Tanpa Pantangan (Balita 24 bln)",
+      "deskripsi": "Balita 24 bulan (L, 12.2 kg/87 cm, Gizi Baik, HAZ -0.2, WHZ 0.0)",
+      "input_profil": {
+        "userId": "konsul-b02",
+        "tanggal": "2026-12-01",
+        "umur": 24,
+        "jenisKelamin": "LAKI_LAKI",
+        "beratBadan": 12.2,
+        "tinggiBadan": 87,
+        "kategoriKondisi": "ANAK_BALITA",
+        "alergi": "",
+        "pantanganMedis": "",
+        "nutrisi": {
+          "lifeStage": "child1to3",
+          "calories": 1000,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 125.0
+          },
+          "protein": {
+            "percent": 15,
+            "grams": 37.5
+          },
+          "fat": {
+            "percent": 35,
+            "grams": 38.9
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 16.1,
+          "haz": -0.2,
+          "whz": 0.0,
+          "statusNutrisi": "Gizi Baik"
+        }
+      },
+      "alergi": "",
+      "pantangan": "",
+      "target_kkal": 1000,
+      "target_makro": {
+        "protein_g": 37.5,
+        "fat_g": 38.9,
+        "carbs_g": 125.0
+      },
+      "aktual": {
+        "kalori": 1114.0,
+        "protein": 98.0,
+        "lemak": 11.9,
+        "karbo": 152.0,
+        "cakupan_pct": 111.4
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "58",
+              "nama": "Strained Rice Porridge",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 120.0,
+              "protein": 2.5,
+              "lemak": 0.5,
+              "karbo": 26.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "42",
+              "nama": "Tilapia Fish",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 96.0,
+              "protein": 20.0,
+              "lemak": 2.0,
+              "karbo": 0.0,
+              "skor": 98.0,
+              "alergen": "ikan"
+            },
+            {
+              "produk_id": "35",
+              "nama": "Oranges",
+              "peran": "buah/sayur",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 43.0,
+              "protein": 1.0,
+              "lemak": 0.0,
+              "karbo": 12.0,
+              "skor": 58.7,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 259.0,
+          "total_protein": 23.5,
+          "total_lemak": 2.5,
+          "total_karbo": 38.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "3",
+              "nama": "Greek Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 2,
+              "kalori": 118.0,
+              "protein": 20.0,
+              "lemak": 0.0,
+              "karbo": 8.0,
+              "skor": 56.6,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 118.0,
+          "total_protein": 20.0,
+          "total_lemak": 0.0,
+          "total_karbo": 8.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "18",
+              "nama": "Quinoa",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 120.0,
+              "protein": 4.0,
+              "lemak": 2.0,
+              "karbo": 21.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "2",
+              "nama": "Fresh Chicken Breast",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 165.0,
+              "protein": 31.0,
+              "lemak": 4.0,
+              "karbo": 0.0,
+              "skor": 96.2,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 86.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 20.0,
+              "skor": 52.4,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 371.0,
+          "total_protein": 37.0,
+          "total_lemak": 6.0,
+          "total_karbo": 41.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "43",
+              "nama": "Strawberry Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 1,
+              "kalori": 95.0,
+              "protein": 4.0,
+              "lemak": 1.0,
+              "karbo": 16.0,
+              "skor": 49.2,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 95.0,
+          "total_protein": 4.0,
+          "total_lemak": 1.0,
+          "total_karbo": 16.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "56",
+              "nama": "Air Tajin Broth",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 100.0,
+              "protein": 2.0,
+              "lemak": 0.4,
+              "karbo": 22.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "19",
+              "nama": "Lentils",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 116.0,
+              "protein": 9.0,
+              "lemak": 0.0,
+              "karbo": 20.0,
+              "skor": 99.5,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "62",
+              "nama": "Pureed Spinach Soup",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 55.0,
+              "protein": 2.5,
+              "lemak": 2.0,
+              "karbo": 7.0,
+              "skor": 50.0,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 271.0,
+          "total_protein": 13.5,
+          "total_lemak": 2.4,
+          "total_karbo": 49.0
+        }
+      },
+      "pelengkap": [
+        "Honey",
+        "Extra Virgin Olive Oil",
+        "Palm Sugar"
+      ],
+      "alergi_terdeteksi": [],
+      "pantangan_terdeteksi": [],
+      "kandidat_aman": 56,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "B-03",
+      "grup": "ANAK_BALITA",
+      "tipe_batasan": "2. Alergi Saja (Usia 18 bln)",
+      "deskripsi": "Balita 18 bulan (P, 10.5 kg/80 cm, Gizi Baik, HAZ -0.4, WHZ 0.0)",
+      "input_profil": {
+        "userId": "konsul-b03",
+        "tanggal": "2026-12-01",
+        "umur": 18,
+        "jenisKelamin": "PEREMPUAN",
+        "beratBadan": 10.5,
+        "tinggiBadan": 80,
+        "kategoriKondisi": "ANAK_BALITA",
+        "alergi": "telur, susu",
+        "pantanganMedis": "",
+        "nutrisi": {
+          "lifeStage": "child1to3",
+          "calories": 900,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 112.5
+          },
+          "protein": {
+            "percent": 15,
+            "grams": 33.8
+          },
+          "fat": {
+            "percent": 35,
+            "grams": 35.0
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 16.4,
+          "haz": -0.4,
+          "whz": 0.0,
+          "statusNutrisi": "Gizi Baik"
+        }
+      },
+      "alergi": "telur, susu",
+      "pantangan": "",
+      "target_kkal": 900,
+      "target_makro": {
+        "protein_g": 33.8,
+        "fat_g": 35.0,
+        "carbs_g": 112.5
+      },
+      "aktual": {
+        "kalori": 1071.0,
+        "protein": 61.0,
+        "lemak": 14.4,
+        "karbo": 188.0,
+        "cakupan_pct": 119.0
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "13",
+              "nama": "Oatmeal",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 150.0,
+              "protein": 5.0,
+              "lemak": 3.0,
+              "karbo": 27.0,
+              "skor": 99.9,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "19",
+              "nama": "Lentils",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 116.0,
+              "protein": 9.0,
+              "lemak": 0.0,
+              "karbo": 20.0,
+              "skor": 99.3,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "35",
+              "nama": "Oranges",
+              "peran": "buah/sayur",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 43.0,
+              "protein": 1.0,
+              "lemak": 0.0,
+              "karbo": 12.0,
+              "skor": 57.3,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 309.0,
+          "total_protein": 15.0,
+          "total_lemak": 3.0,
+          "total_karbo": 59.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "21",
+              "nama": "Fuji Apples",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 2,
+              "kalori": 104.0,
+              "protein": 0.0,
+              "lemak": 0.0,
+              "karbo": 28.0,
+              "skor": 38.5,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 104.0,
+          "total_protein": 0.0,
+          "total_lemak": 0.0,
+          "total_karbo": 28.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "23",
+              "nama": "Whole Wheat Bread",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 160.0,
+              "protein": 8.0,
+              "lemak": 2.0,
+              "karbo": 28.0,
+              "skor": 100.0,
+              "alergen": "gluten"
+            },
+            {
+              "produk_id": "27",
+              "nama": "Edamame",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 121.0,
+              "protein": 12.0,
+              "lemak": 5.0,
+              "karbo": 11.0,
+              "skor": 89.2,
+              "alergen": "kedelai"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 86.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 20.0,
+              "skor": 52.0,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 367.0,
+          "total_protein": 22.0,
+          "total_lemak": 7.0,
+          "total_karbo": 59.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "36",
+              "nama": "Dragon Fruit",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 2,
+              "kalori": 120.0,
+              "protein": 2.0,
+              "lemak": 2.0,
+              "karbo": 26.0,
+              "skor": 39.3,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 120.0,
+          "total_protein": 2.0,
+          "total_lemak": 2.0,
+          "total_karbo": 26.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "56",
+              "nama": "Air Tajin Broth",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 50.0,
+              "protein": 1.0,
+              "lemak": 0.2,
+              "karbo": 11.0,
+              "skor": 98.7,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "42",
+              "nama": "Tilapia Fish",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 96.0,
+              "protein": 20.0,
+              "lemak": 2.0,
+              "karbo": 0.0,
+              "skor": 98.1,
+              "alergen": "ikan"
+            },
+            {
+              "produk_id": "57",
+              "nama": "Strained Tomato Juice",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 25.0,
+              "protein": 1.0,
+              "lemak": 0.2,
+              "karbo": 5.0,
+              "skor": 56.5,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 171.0,
+          "total_protein": 22.0,
+          "total_lemak": 2.4,
+          "total_karbo": 16.0
+        }
+      },
+      "pelengkap": [
+        "Extra Virgin Olive Oil",
+        "Red Onion",
+        "Avocado"
+      ],
+      "alergi_terdeteksi": [
+        "susu",
+        "telur"
+      ],
+      "pantangan_terdeteksi": [],
+      "kandidat_aman": 48,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "B-04",
+      "grup": "ANAK_BALITA",
+      "tipe_batasan": "3. Pantangan Saja (Usia 48 bln, Gizi Lebih)",
+      "deskripsi": "Balita 48 bulan (P, 21.5 kg/102 cm, Gizi Lebih, HAZ 0.2, WHZ 2.3)",
+      "input_profil": {
+        "userId": "konsul-b04",
+        "tanggal": "2026-12-01",
+        "umur": 48,
+        "jenisKelamin": "PEREMPUAN",
+        "beratBadan": 21.5,
+        "tinggiBadan": 102,
+        "kategoriKondisi": "ANAK_BALITA",
+        "alergi": "",
+        "pantanganMedis": "makanan manis, rendah garam",
+        "nutrisi": {
+          "lifeStage": "child4to18",
+          "calories": 1300,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 162.5
+          },
+          "protein": {
+            "percent": 15,
+            "grams": 48.8
+          },
+          "fat": {
+            "percent": 35,
+            "grams": 50.6
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 20.7,
+          "haz": 0.2,
+          "whz": 2.3,
+          "statusNutrisi": "Gizi Lebih"
+        }
+      },
+      "alergi": "",
+      "pantangan": "makanan manis, rendah garam",
+      "target_kkal": 1300,
+      "target_makro": {
+        "protein_g": 48.8,
+        "fat_g": 50.6,
+        "carbs_g": 162.5
+      },
+      "aktual": {
+        "kalori": 1170.0,
+        "protein": 82.5,
+        "lemak": 13.5,
+        "karbo": 185.0,
+        "cakupan_pct": 90.0
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "58",
+              "nama": "Strained Rice Porridge",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 120.0,
+              "protein": 2.5,
+              "lemak": 0.5,
+              "karbo": 26.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "19",
+              "nama": "Lentils",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 116.0,
+              "protein": 9.0,
+              "lemak": 0.0,
+              "karbo": 20.0,
+              "skor": 99.4,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "35",
+              "nama": "Oranges",
+              "peran": "buah/sayur",
+              "jenis": "fruit",
+              "qty": 2,
+              "kalori": 86.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 24.0,
+              "skor": 64.6,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 322.0,
+          "total_protein": 13.5,
+          "total_lemak": 0.5,
+          "total_karbo": 70.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "43",
+              "nama": "Strawberry Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 1,
+              "kalori": 95.0,
+              "protein": 4.0,
+              "lemak": 1.0,
+              "karbo": 16.0,
+              "skor": 49.4,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 95.0,
+          "total_protein": 4.0,
+          "total_lemak": 1.0,
+          "total_karbo": 16.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "13",
+              "nama": "Oatmeal",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 150.0,
+              "protein": 5.0,
+              "lemak": 3.0,
+              "karbo": 27.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "27",
+              "nama": "Edamame",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 121.0,
+              "protein": 12.0,
+              "lemak": 5.0,
+              "karbo": 11.0,
+              "skor": 91.0,
+              "alergen": "kedelai"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 86.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 20.0,
+              "skor": 52.8,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 357.0,
+          "total_protein": 19.0,
+          "total_lemak": 8.0,
+          "total_karbo": 58.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "3",
+              "nama": "Greek Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 2,
+              "kalori": 118.0,
+              "protein": 20.0,
+              "lemak": 0.0,
+              "karbo": 8.0,
+              "skor": 37.0,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 118.0,
+          "total_protein": 20.0,
+          "total_lemak": 0.0,
+          "total_karbo": 8.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "18",
+              "nama": "Quinoa",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 120.0,
+              "protein": 4.0,
+              "lemak": 2.0,
+              "karbo": 21.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "42",
+              "nama": "Tilapia Fish",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 96.0,
+              "protein": 20.0,
+              "lemak": 2.0,
+              "karbo": 0.0,
+              "skor": 98.4,
+              "alergen": "ikan"
+            },
+            {
+              "produk_id": "29",
+              "nama": "Red Bell Pepper",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 62.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 12.0,
+              "skor": 56.6,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 278.0,
+          "total_protein": 26.0,
+          "total_lemak": 4.0,
+          "total_karbo": 33.0
+        }
+      },
+      "pelengkap": [
+        "Extra Virgin Olive Oil",
+        "Red Onion",
+        "Avocado"
+      ],
+      "alergi_terdeteksi": [],
+      "pantangan_terdeteksi": [
+        "manis",
+        "rendah_garam"
+      ],
+      "kandidat_aman": 51,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "B-05",
+      "grup": "ANAK_BALITA",
+      "tipe_batasan": "4. Alergi + Pantangan (Usia 36 bln, Stunting)",
+      "deskripsi": "Balita 36 bulan Stunting (L, 11.8 kg/87 cm, Gizi Kurang, HAZ -2.5, WHZ -1.3)",
+      "input_profil": {
+        "userId": "konsul-b05",
+        "tanggal": "2026-12-01",
+        "umur": 36,
+        "jenisKelamin": "LAKI_LAKI",
+        "beratBadan": 11.8,
+        "tinggiBadan": 87,
+        "kategoriKondisi": "ANAK_BALITA",
+        "alergi": "ikan, kacang",
+        "pantanganMedis": "pedas, makanan manis",
+        "nutrisi": {
+          "lifeStage": "child1to3",
+          "calories": 1150,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 143.8
+          },
+          "protein": {
+            "percent": 15,
+            "grams": 43.1
+          },
+          "fat": {
+            "percent": 35,
+            "grams": 44.7
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 15.6,
+          "haz": -2.5,
+          "whz": -1.3,
+          "statusNutrisi": "Gizi Kurang"
+        }
+      },
+      "alergi": "ikan, kacang",
+      "pantangan": "pedas, makanan manis",
+      "target_kkal": 1150,
+      "target_makro": {
+        "protein_g": 43.1,
+        "fat_g": 44.7,
+        "carbs_g": 143.8
+      },
+      "aktual": {
+        "kalori": 1175.0,
+        "protein": 91.0,
+        "lemak": 19.4,
+        "karbo": 164.0,
+        "cakupan_pct": 102.2
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "18",
+              "nama": "Quinoa",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 120.0,
+              "protein": 4.0,
+              "lemak": 2.0,
+              "karbo": 21.0,
+              "skor": 99.9,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "27",
+              "nama": "Edamame",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 121.0,
+              "protein": 12.0,
+              "lemak": 5.0,
+              "karbo": 11.0,
+              "skor": 97.4,
+              "alergen": "kedelai"
+            },
+            {
+              "produk_id": "35",
+              "nama": "Oranges",
+              "peran": "buah/sayur",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 43.0,
+              "protein": 1.0,
+              "lemak": 0.0,
+              "karbo": 12.0,
+              "skor": 57.7,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 284.0,
+          "total_protein": 17.0,
+          "total_lemak": 7.0,
+          "total_karbo": 44.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "43",
+              "nama": "Strawberry Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 1,
+              "kalori": 95.0,
+              "protein": 4.0,
+              "lemak": 1.0,
+              "karbo": 16.0,
+              "skor": 44.8,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 95.0,
+          "total_protein": 4.0,
+          "total_lemak": 1.0,
+          "total_karbo": 16.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "1",
+              "nama": "Organic Brown Rice",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 220.0,
+              "protein": 6.0,
+              "lemak": 2.0,
+              "karbo": 46.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "2",
+              "nama": "Fresh Chicken Breast",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 165.0,
+              "protein": 31.0,
+              "lemak": 4.0,
+              "karbo": 0.0,
+              "skor": 95.8,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 86.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 20.0,
+              "skor": 51.4,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 471.0,
+          "total_protein": 39.0,
+          "total_lemak": 6.0,
+          "total_karbo": 66.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "3",
+              "nama": "Greek Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 2,
+              "kalori": 118.0,
+              "protein": 20.0,
+              "lemak": 0.0,
+              "karbo": 8.0,
+              "skor": 48.8,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 118.0,
+          "total_protein": 20.0,
+          "total_lemak": 0.0,
+          "total_karbo": 8.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "56",
+              "nama": "Air Tajin Broth",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 100.0,
+              "protein": 2.0,
+              "lemak": 0.4,
+              "karbo": 22.0,
+              "skor": 99.2,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "10",
+              "nama": "Tofu",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 76.0,
+              "protein": 8.0,
+              "lemak": 5.0,
+              "karbo": 2.0,
+              "skor": 69.4,
+              "alergen": "kedelai"
+            },
+            {
+              "produk_id": "29",
+              "nama": "Red Bell Pepper",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 31.0,
+              "protein": 1.0,
+              "lemak": 0.0,
+              "karbo": 6.0,
+              "skor": 53.9,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 207.0,
+          "total_protein": 11.0,
+          "total_lemak": 5.4,
+          "total_karbo": 30.0
+        }
+      },
+      "pelengkap": [
+        "Extra Virgin Olive Oil",
+        "Red Onion",
+        "Avocado"
+      ],
+      "alergi_terdeteksi": [
+        "ikan",
+        "kacang",
+        "polong"
+      ],
+      "pantangan_terdeteksi": [
+        "manis",
+        "pedas"
+      ],
+      "kandidat_aman": 45,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "P-01",
+      "grup": "PASCA_OPERASI",
+      "tipe_batasan": "1a. Tanpa Alergi & Tanpa Pantangan (Diet Cair — Saluran Cerna)",
+      "deskripsi": "Pasca Operasi Saluran Cerna — Diet Cair (L, 45 th, 70 kg/172 cm, Normal)",
+      "input_profil": {
+        "userId": "konsul-p01",
+        "tanggal": "2026-12-01",
+        "umur": 45,
+        "jenisKelamin": "LAKI_LAKI",
+        "beratBadan": 70,
+        "tinggiBadan": 172,
+        "kategoriKondisi": "PASCA_OPERASI",
+        "tahapDiet": "cair",
+        "jenisOperasi": "saluran_cerna",
+        "alergi": "",
+        "pantanganMedis": "",
+        "nutrisi": {
+          "lifeStage": "adult19Plus",
+          "calories": 1500,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 187.5
+          },
+          "protein": {
+            "percent": 25,
+            "grams": 93.8
+          },
+          "fat": {
+            "percent": 25,
+            "grams": 41.7
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 23.7,
+          "statusNutrisi": "Normal"
+        }
+      },
+      "alergi": "",
+      "pantangan": "",
+      "target_kkal": 1500,
+      "target_makro": {
+        "protein_g": 93.8,
+        "fat_g": 41.7,
+        "carbs_g": 187.5
+      },
+      "aktual": {
+        "kalori": 1121.0,
+        "protein": 88.3,
+        "lemak": 21.1,
+        "karbo": 147.5,
+        "cakupan_pct": 74.7
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "56",
+              "nama": "Air Tajin Broth",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 3,
+              "kalori": 150.0,
+              "protein": 3.0,
+              "lemak": 0.6,
+              "karbo": 33.0,
+              "skor": 0.8,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "55",
+              "nama": "Soy Milk",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 2,
+              "kalori": 108.0,
+              "protein": 8.0,
+              "lemak": 4.0,
+              "karbo": 10.0,
+              "skor": 51.4,
+              "alergen": "kedelai"
+            },
+            {
+              "produk_id": "54",
+              "nama": "Fresh Apple Juice",
+              "peran": "buah/sayur",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 60.0,
+              "protein": 0.3,
+              "lemak": 0.2,
+              "karbo": 14.0,
+              "skor": 43.6,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 318.0,
+          "total_protein": 11.3,
+          "total_lemak": 4.8,
+          "total_karbo": 57.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "30",
+              "nama": "Low Fat Milk",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 4,
+              "kalori": 168.0,
+              "protein": 12.0,
+              "lemak": 4.0,
+              "karbo": 20.0,
+              "skor": 1.4,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 168.0,
+          "total_protein": 12.0,
+          "total_lemak": 4.0,
+          "total_karbo": 20.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "57",
+              "nama": "Strained Tomato Juice",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 9,
+              "kalori": 225.0,
+              "protein": 9.0,
+              "lemak": 1.8,
+              "karbo": 45.0,
+              "skor": 40.5,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "51",
+              "nama": "Chicken Broth",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 5,
+              "kalori": 175.0,
+              "protein": 30.0,
+              "lemak": 5.0,
+              "karbo": 5.0,
+              "skor": 0.4,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "53",
+              "nama": "Clear Vegetable Broth",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 5,
+              "kalori": 100.0,
+              "protein": 5.0,
+              "lemak": 1.0,
+              "karbo": 17.5,
+              "skor": 3.3,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 500.0,
+          "total_protein": 44.0,
+          "total_lemak": 7.8,
+          "total_karbo": 67.5
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [],
+          "total_kalori": 0,
+          "total_protein": 0,
+          "total_lemak": 0,
+          "total_karbo": 0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "52",
+              "nama": "Beef Bone Broth",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 3,
+              "kalori": 135.0,
+              "protein": 21.0,
+              "lemak": 4.5,
+              "karbo": 3.0,
+              "skor": 41.1,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 135.0,
+          "total_protein": 21.0,
+          "total_lemak": 4.5,
+          "total_karbo": 3.0
+        }
+      },
+      "pelengkap": [],
+      "alergi_terdeteksi": [],
+      "pantangan_terdeteksi": [],
+      "kandidat_aman": 8,
+      "peringatan": [
+        "Menu ini baru memenuhi sekitar 75% target energi harian dan sesi snack sore belum terisi, karena hanya 8 produk di katalog yang sesuai tekstur diet cair. Lengkapi asupan sesuai arahan dokter atau ahli gizi."
+      ],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "P-02",
+      "grup": "PASCA_OPERASI",
+      "tipe_batasan": "1b. Tanpa Alergi & Tanpa Pantangan (Diet Saring — Ortopedi)",
+      "deskripsi": "Pasca Operasi Ortopedi — Diet Saring (P, 52 th, 72 kg/160 cm, Overweight)",
+      "input_profil": {
+        "userId": "konsul-p02",
+        "tanggal": "2026-12-01",
+        "umur": 52,
+        "jenisKelamin": "PEREMPUAN",
+        "beratBadan": 72,
+        "tinggiBadan": 160,
+        "kategoriKondisi": "PASCA_OPERASI",
+        "tahapDiet": "saring",
+        "jenisOperasi": "ortopedi",
+        "alergi": "",
+        "pantanganMedis": "",
+        "nutrisi": {
+          "lifeStage": "adult19Plus",
+          "calories": 1600,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 200.0
+          },
+          "protein": {
+            "percent": 25,
+            "grams": 100.0
+          },
+          "fat": {
+            "percent": 25,
+            "grams": 44.4
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 28.1,
+          "statusNutrisi": "Overweight"
+        }
+      },
+      "alergi": "",
+      "pantangan": "",
+      "target_kkal": 1600,
+      "target_makro": {
+        "protein_g": 100.0,
+        "fat_g": 44.4,
+        "carbs_g": 200.0
+      },
+      "aktual": {
+        "kalori": 1754.0,
+        "protein": 125.3,
+        "lemak": 31.3,
+        "karbo": 234.0,
+        "cakupan_pct": 109.6
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "58",
+              "nama": "Strained Rice Porridge",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 240.0,
+              "protein": 5.0,
+              "lemak": 1.0,
+              "karbo": 52.0,
+              "skor": 60.3,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "55",
+              "nama": "Soy Milk",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 3,
+              "kalori": 162.0,
+              "protein": 12.0,
+              "lemak": 6.0,
+              "karbo": 15.0,
+              "skor": 51.5,
+              "alergen": "kedelai"
+            },
+            {
+              "produk_id": "54",
+              "nama": "Fresh Apple Juice",
+              "peran": "buah/sayur",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 60.0,
+              "protein": 0.3,
+              "lemak": 0.2,
+              "karbo": 14.0,
+              "skor": 43.7,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 462.0,
+          "total_protein": 17.3,
+          "total_lemak": 7.2,
+          "total_karbo": 81.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "3",
+              "nama": "Greek Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 3,
+              "kalori": 177.0,
+              "protein": 30.0,
+              "lemak": 0.0,
+              "karbo": 12.0,
+              "skor": 49.2,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 177.0,
+          "total_protein": 30.0,
+          "total_lemak": 0.0,
+          "total_karbo": 12.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "56",
+              "nama": "Air Tajin Broth",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 5,
+              "kalori": 250.0,
+              "protein": 5.0,
+              "lemak": 1.0,
+              "karbo": 55.0,
+              "skor": 0.7,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "59",
+              "nama": "Pureed Chicken Soup",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 2,
+              "kalori": 260.0,
+              "protein": 28.0,
+              "lemak": 8.0,
+              "karbo": 16.0,
+              "skor": 51.4,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "62",
+              "nama": "Pureed Spinach Soup",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 110.0,
+              "protein": 5.0,
+              "lemak": 4.0,
+              "karbo": 14.0,
+              "skor": 47.3,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 620.0,
+          "total_protein": 38.0,
+          "total_lemak": 13.0,
+          "total_karbo": 85.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "43",
+              "nama": "Strawberry Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 2,
+              "kalori": 190.0,
+              "protein": 8.0,
+              "lemak": 2.0,
+              "karbo": 32.0,
+              "skor": 50.4,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 190.0,
+          "total_protein": 8.0,
+          "total_lemak": 2.0,
+          "total_karbo": 32.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "60",
+              "nama": "Pureed Tofu Soup",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 95.0,
+              "protein": 8.0,
+              "lemak": 4.0,
+              "karbo": 6.0,
+              "skor": 50.0,
+              "alergen": "kedelai"
+            },
+            {
+              "produk_id": "52",
+              "nama": "Beef Bone Broth",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 3,
+              "kalori": 135.0,
+              "protein": 21.0,
+              "lemak": 4.5,
+              "karbo": 3.0,
+              "skor": 40.9,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "57",
+              "nama": "Strained Tomato Juice",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 3,
+              "kalori": 75.0,
+              "protein": 3.0,
+              "lemak": 0.6,
+              "karbo": 15.0,
+              "skor": 40.2,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 305.0,
+          "total_protein": 32.0,
+          "total_lemak": 9.1,
+          "total_karbo": 24.0
+        }
+      },
+      "pelengkap": [],
+      "alergi_terdeteksi": [],
+      "pantangan_terdeteksi": [],
+      "kandidat_aman": 17,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "P-03",
+      "grup": "PASCA_OPERASI",
+      "tipe_batasan": "2. Alergi Saja (Diet Lunak — Caesar/SC)",
+      "deskripsi": "Pasca Operasi Caesar/SC — Diet Lunak (P, 29 th, 62 kg/158 cm, Normal)",
+      "input_profil": {
+        "userId": "konsul-p03",
+        "tanggal": "2026-12-01",
+        "umur": 29,
+        "jenisKelamin": "PEREMPUAN",
+        "beratBadan": 62,
+        "tinggiBadan": 158,
+        "kategoriKondisi": "PASCA_OPERASI",
+        "tahapDiet": "lunak",
+        "jenisOperasi": "caesar",
+        "alergi": "telur, seafood",
+        "pantanganMedis": "",
+        "nutrisi": {
+          "lifeStage": "adult19Plus",
+          "calories": 2000,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 250.0
+          },
+          "protein": {
+            "percent": 25,
+            "grams": 125.0
+          },
+          "fat": {
+            "percent": 25,
+            "grams": 55.6
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 24.8,
+          "statusNutrisi": "Normal"
+        }
+      },
+      "alergi": "telur, seafood",
+      "pantangan": "",
+      "target_kkal": 2000,
+      "target_makro": {
+        "protein_g": 125.0,
+        "fat_g": 55.6,
+        "carbs_g": 250.0
+      },
+      "aktual": {
+        "kalori": 2258.0,
+        "protein": 111.0,
+        "lemak": 24.0,
+        "karbo": 423.0,
+        "cakupan_pct": 112.9
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "13",
+              "nama": "Oatmeal",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 300.0,
+              "protein": 10.0,
+              "lemak": 6.0,
+              "karbo": 54.0,
+              "skor": 83.8,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "48",
+              "nama": "Kidney Beans",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 333.0,
+              "protein": 24.0,
+              "lemak": 1.0,
+              "karbo": 60.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "62",
+              "nama": "Pureed Spinach Soup",
+              "peran": "buah/sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 110.0,
+              "protein": 5.0,
+              "lemak": 4.0,
+              "karbo": 14.0,
+              "skor": 49.4,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 743.0,
+          "total_protein": 39.0,
+          "total_lemak": 11.0,
+          "total_karbo": 128.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "43",
+              "nama": "Strawberry Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 2,
+              "kalori": 190.0,
+              "protein": 8.0,
+              "lemak": 2.0,
+              "karbo": 32.0,
+              "skor": 43.0,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 190.0,
+          "total_protein": 8.0,
+          "total_lemak": 2.0,
+          "total_karbo": 32.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "1",
+              "nama": "Organic Brown Rice",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 3,
+              "kalori": 330.0,
+              "protein": 9.0,
+              "lemak": 3.0,
+              "karbo": 69.0,
+              "skor": 49.5,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "44",
+              "nama": "Mung Beans",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 347.0,
+              "protein": 24.0,
+              "lemak": 1.0,
+              "karbo": 63.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "50",
+              "nama": "Mustard Greens",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 11,
+              "kalori": 143.0,
+              "protein": 11.0,
+              "lemak": 0.0,
+              "karbo": 33.0,
+              "skor": 53.3,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 820.0,
+          "total_protein": 44.0,
+          "total_lemak": 4.0,
+          "total_karbo": 165.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "16",
+              "nama": "Banana",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 2,
+              "kalori": 178.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 46.0,
+              "skor": 9.3,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 178.0,
+          "total_protein": 2.0,
+          "total_lemak": 0.0,
+          "total_karbo": 46.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "18",
+              "nama": "Quinoa",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 120.0,
+              "protein": 4.0,
+              "lemak": 2.0,
+              "karbo": 21.0,
+              "skor": 89.1,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "27",
+              "nama": "Edamame",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 121.0,
+              "protein": 12.0,
+              "lemak": 5.0,
+              "karbo": 11.0,
+              "skor": 99.9,
+              "alergen": "kedelai"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 86.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 20.0,
+              "skor": 49.2,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 327.0,
+          "total_protein": 18.0,
+          "total_lemak": 7.0,
+          "total_karbo": 52.0
+        }
+      },
+      "pelengkap": [
+        "Avocado"
+      ],
+      "alergi_terdeteksi": [
+        "cumi",
+        "ikan",
+        "kepiting",
+        "kerang",
+        "lobster",
+        "telur",
+        "udang"
+      ],
+      "pantangan_terdeteksi": [],
+      "kandidat_aman": 30,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "P-04",
+      "grup": "PASCA_OPERASI",
+      "tipe_batasan": "3. Pantangan Saja (Diet Biasa — Umum)",
+      "deskripsi": "Pasca Operasi Umum — Diet Biasa (L, 40 th, 76 kg/173 cm, Overweight)",
+      "input_profil": {
+        "userId": "konsul-p04",
+        "tanggal": "2026-12-01",
+        "umur": 40,
+        "jenisKelamin": "LAKI_LAKI",
+        "beratBadan": 76,
+        "tinggiBadan": 173,
+        "kategoriKondisi": "PASCA_OPERASI",
+        "tahapDiet": "biasa",
+        "jenisOperasi": "umum",
+        "alergi": "",
+        "pantanganMedis": "pedas, gorengan, rendah garam",
+        "nutrisi": {
+          "lifeStage": "adult19Plus",
+          "calories": 2100,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 262.5
+          },
+          "protein": {
+            "percent": 25,
+            "grams": 131.2
+          },
+          "fat": {
+            "percent": 25,
+            "grams": 58.3
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 25.4,
+          "statusNutrisi": "Overweight"
+        }
+      },
+      "alergi": "",
+      "pantangan": "pedas, gorengan, rendah garam",
+      "target_kkal": 2100,
+      "target_makro": {
+        "protein_g": 131.2,
+        "fat_g": 58.3,
+        "carbs_g": 262.5
+      },
+      "aktual": {
+        "kalori": 2094.0,
+        "protein": 133.0,
+        "lemak": 45.0,
+        "karbo": 302.0,
+        "cakupan_pct": 99.7
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "23",
+              "nama": "Whole Wheat Bread",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 3,
+              "kalori": 240.0,
+              "protein": 12.0,
+              "lemak": 3.0,
+              "karbo": 42.0,
+              "skor": 100.0,
+              "alergen": "gluten"
+            },
+            {
+              "produk_id": "4",
+              "nama": "Salmon Fillet",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 208.0,
+              "protein": 22.0,
+              "lemak": 13.0,
+              "karbo": 0.0,
+              "skor": 100.0,
+              "alergen": "ikan"
+            },
+            {
+              "produk_id": "50",
+              "nama": "Mustard Greens",
+              "peran": "buah/sayur",
+              "jenis": "vegetable",
+              "qty": 8,
+              "kalori": 104.0,
+              "protein": 8.0,
+              "lemak": 0.0,
+              "karbo": 24.0,
+              "skor": 50.4,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 552.0,
+          "total_protein": 42.0,
+          "total_lemak": 16.0,
+          "total_karbo": 66.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "45",
+              "nama": "Ajwa Dates",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 1,
+              "kalori": 277.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 75.0,
+              "skor": 49.4,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 277.0,
+          "total_protein": 2.0,
+          "total_lemak": 0.0,
+          "total_karbo": 75.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "13",
+              "nama": "Oatmeal",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 300.0,
+              "protein": 10.0,
+              "lemak": 6.0,
+              "karbo": 54.0,
+              "skor": 54.2,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "24",
+              "nama": "Lean Beef Mince",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 250.0,
+              "protein": 26.0,
+              "lemak": 15.0,
+              "karbo": 0.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 172.0,
+              "protein": 4.0,
+              "lemak": 0.0,
+              "karbo": 40.0,
+              "skor": 49.2,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 722.0,
+          "total_protein": 40.0,
+          "total_lemak": 21.0,
+          "total_karbo": 94.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "43",
+              "nama": "Strawberry Yogurt",
+              "peran": "selingan",
+              "jenis": "dairy",
+              "qty": 2,
+              "kalori": 190.0,
+              "protein": 8.0,
+              "lemak": 2.0,
+              "karbo": 32.0,
+              "skor": 45.4,
+              "alergen": "susu"
+            }
+          ],
+          "total_kalori": 190.0,
+          "total_protein": 8.0,
+          "total_lemak": 2.0,
+          "total_karbo": 32.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "18",
+              "nama": "Quinoa",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 120.0,
+              "protein": 4.0,
+              "lemak": 2.0,
+              "karbo": 21.0,
+              "skor": 93.8,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "2",
+              "nama": "Fresh Chicken Breast",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 165.0,
+              "protein": 31.0,
+              "lemak": 4.0,
+              "karbo": 0.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "17",
+              "nama": "Broccoli",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 68.0,
+              "protein": 6.0,
+              "lemak": 0.0,
+              "karbo": 14.0,
+              "skor": 49.9,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 353.0,
+          "total_protein": 41.0,
+          "total_lemak": 6.0,
+          "total_karbo": 35.0
+        }
+      },
+      "pelengkap": [
+        "Honey",
+        "Palm Sugar",
+        "Red Onion"
+      ],
+      "alergi_terdeteksi": [],
+      "pantangan_terdeteksi": [
+        "gorengan",
+        "pedas",
+        "rendah_garam"
+      ],
+      "kandidat_aman": 51,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    },
+    {
+      "kode": "P-05",
+      "grup": "PASCA_OPERASI",
+      "tipe_batasan": "4. Alergi + Pantangan (Diet Lunak — Saluran Cerna)",
+      "deskripsi": "Pasca Operasi Saluran Cerna — Diet Lunak (L, 35 th, 68 kg/174 cm, Normal)",
+      "input_profil": {
+        "userId": "konsul-p05",
+        "tanggal": "2026-12-01",
+        "umur": 35,
+        "jenisKelamin": "LAKI_LAKI",
+        "beratBadan": 68,
+        "tinggiBadan": 174,
+        "kategoriKondisi": "PASCA_OPERASI",
+        "tahapDiet": "lunak",
+        "jenisOperasi": "saluran_cerna",
+        "alergi": "susu, kedelai",
+        "pantanganMedis": "rendah lemak, maag",
+        "nutrisi": {
+          "lifeStage": "adult19Plus",
+          "calories": 1700,
+          "carbohydrates": {
+            "percent": 50,
+            "grams": 212.5
+          },
+          "protein": {
+            "percent": 25,
+            "grams": 106.2
+          },
+          "fat": {
+            "percent": 25,
+            "grams": 47.2
+          },
+          "warnings": []
+        },
+        "asesmen": {
+          "bmi": 22.5,
+          "statusNutrisi": "Normal"
+        }
+      },
+      "alergi": "susu, kedelai",
+      "pantangan": "rendah lemak, maag",
+      "target_kkal": 1700,
+      "target_makro": {
+        "protein_g": 106.2,
+        "fat_g": 47.2,
+        "carbs_g": 212.5
+      },
+      "aktual": {
+        "kalori": 1983.0,
+        "protein": 118.4,
+        "lemak": 16.4,
+        "karbo": 360.0,
+        "cakupan_pct": 116.6
+      },
+      "sesi": {
+        "pagi": {
+          "label": "Sarapan (Pagi)",
+          "items": [
+            {
+              "produk_id": "13",
+              "nama": "Oatmeal",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 150.0,
+              "protein": 5.0,
+              "lemak": 3.0,
+              "karbo": 27.0,
+              "skor": 85.6,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "42",
+              "nama": "Tilapia Fish",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 2,
+              "kalori": 192.0,
+              "protein": 40.0,
+              "lemak": 4.0,
+              "karbo": 0.0,
+              "skor": 100.0,
+              "alergen": "ikan"
+            },
+            {
+              "produk_id": "50",
+              "nama": "Mustard Greens",
+              "peran": "buah/sayur",
+              "jenis": "vegetable",
+              "qty": 7,
+              "kalori": 91.0,
+              "protein": 7.0,
+              "lemak": 0.0,
+              "karbo": 21.0,
+              "skor": 49.9,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 433.0,
+          "total_protein": 52.0,
+          "total_lemak": 7.0,
+          "total_karbo": 48.0
+        },
+        "snack_pagi": {
+          "label": "Snack Pagi",
+          "items": [
+            {
+              "produk_id": "16",
+              "nama": "Banana",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 2,
+              "kalori": 178.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 46.0,
+              "skor": 46.6,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 178.0,
+          "total_protein": 2.0,
+          "total_lemak": 0.0,
+          "total_karbo": 46.0
+        },
+        "siang": {
+          "label": "Makan Siang",
+          "items": [
+            {
+              "produk_id": "58",
+              "nama": "Strained Rice Porridge",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 2,
+              "kalori": 240.0,
+              "protein": 5.0,
+              "lemak": 1.0,
+              "karbo": 52.0,
+              "skor": 49.7,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "48",
+              "nama": "Kidney Beans",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 333.0,
+              "protein": 24.0,
+              "lemak": 1.0,
+              "karbo": 60.0,
+              "skor": 100.0,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "62",
+              "nama": "Pureed Spinach Soup",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 2,
+              "kalori": 110.0,
+              "protein": 5.0,
+              "lemak": 4.0,
+              "karbo": 14.0,
+              "skor": 47.9,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 683.0,
+          "total_protein": 34.0,
+          "total_lemak": 6.0,
+          "total_karbo": 126.0
+        },
+        "snack_sore": {
+          "label": "Snack Sore",
+          "items": [
+            {
+              "produk_id": "63",
+              "nama": "Applesauce",
+              "peran": "selingan",
+              "jenis": "fruit",
+              "qty": 2,
+              "kalori": 136.0,
+              "protein": 0.4,
+              "lemak": 0.4,
+              "karbo": 36.0,
+              "skor": 4.8,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 136.0,
+          "total_protein": 0.4,
+          "total_lemak": 0.4,
+          "total_karbo": 36.0
+        },
+        "malam": {
+          "label": "Makan Malam",
+          "items": [
+            {
+              "produk_id": "18",
+              "nama": "Quinoa",
+              "peran": "karbo",
+              "jenis": "carb",
+              "qty": 1,
+              "kalori": 120.0,
+              "protein": 4.0,
+              "lemak": 2.0,
+              "karbo": 21.0,
+              "skor": 91.5,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "44",
+              "nama": "Mung Beans",
+              "peran": "lauk",
+              "jenis": "protein",
+              "qty": 1,
+              "kalori": 347.0,
+              "protein": 24.0,
+              "lemak": 1.0,
+              "karbo": 63.0,
+              "skor": 93.1,
+              "alergen": "Tidak ada"
+            },
+            {
+              "produk_id": "5",
+              "nama": "Sweet Potato",
+              "peran": "sayur",
+              "jenis": "vegetable",
+              "qty": 1,
+              "kalori": 86.0,
+              "protein": 2.0,
+              "lemak": 0.0,
+              "karbo": 20.0,
+              "skor": 49.2,
+              "alergen": "Tidak ada"
+            }
+          ],
+          "total_kalori": 553.0,
+          "total_protein": 30.0,
+          "total_lemak": 3.0,
+          "total_karbo": 104.0
+        }
+      },
+      "pelengkap": [],
+      "alergi_terdeteksi": [
+        "kedelai",
+        "susu"
+      ],
+      "pantangan_terdeteksi": [
+        "maag",
+        "rendah_lemak"
+      ],
+      "kandidat_aman": 23,
+      "peringatan": [],
+      "status_menu": "MENU_HARIAN"
+    }
+  ]
+}

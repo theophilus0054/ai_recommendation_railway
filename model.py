@@ -345,9 +345,9 @@ PIRING_CADANGAN = {   # snack tidak mengambil karbo/lauk agar tidak menghabiskan
 PERAN_BAHAN = {'carb': 'karbo', 'protein': 'lauk', 'dairy': 'susu/olahan', 'vegetable': 'sayur', 'fruit': 'buah',
                'snack': 'selingan', 'beverage': 'minuman'}
 BAHAN_PELENGKAP = ['fat', 'spice', 'sweetener']   # minyak, bumbu, gula: pelengkap kecil, bukan menu utama
-VARIASI_TOP_K = 5             # jumlah kandidat teratas yang diundi
-VARIASI_SUHU = 0.05           # makin kecil makin condong ke skor tertinggi
-VARIASI_TOLERANSI = 0.85      # kandidat minimal 85% skor terbaik agar ikut diundi
+VARIASI_TOP_K = 6             # jumlah kandidat teratas yang diundi
+VARIASI_SUHU = 0.25           # makin kecil makin condong ke skor tertinggi; 0.25 menjaga skor tinggi unggul namun tetap variatif
+VARIASI_TOLERANSI = 0.50      # kandidat minimal 50% skor terbaik ikut diundi (minimal 3 kandidat skor > 0.02 bila tersedia)
 PENALTI_RIWAYAT = 0.7         # pengali skor bahan yang sudah muncul di hari-hari sebelumnya
 FOOD_TYPES = ['protein', 'carb', 'vegetable', 'fruit', 'dairy', 'snack', 'beverage', 'fat', 'sweetener', 'spice']
 
@@ -1368,17 +1368,26 @@ def _undi_kandidat(scores: np.ndarray, top_n: int, rng: np.random.Generator) -> 
     if not valid:
         return []
     best = scores[valid[0]]
-    pool = np.array([i for i in valid if scores[i] >= best * VARIASI_TOLERANSI])
+    pool_list = [i for i in valid if scores[i] >= best * VARIASI_TOLERANSI]
+    if len(pool_list) < min(3, len(valid)):
+        pool_list = [i for i in valid if scores[i] > 0.02][:max(3, top_n)] or valid[:max(1, top_n)]
+    pool = np.array(pool_list)
     w = np.exp((scores[pool] - best) / VARIASI_SUHU)
     k = min(top_n, len(pool))
     return [int(i) for i in rng.choice(pool, size=k, replace=False, p=w / w.sum())]
 
 def benih_variasi(profil: dict, tanggal: Optional[str] = None) -> int:
-    """Benih acak dari identitas user + tanggal: menu sama di hari yang sama, berganti di hari berikutnya."""
+    """Benih acak dari identitas user + konteks kondisi/alergi/pantangan + tanggal:
+    menu sama untuk isian profil yang sama di hari yang sama, namun berganti bila hari berganti
+    atau profil/alergi/pantangan/kategori berubah (mis. uji M01-M04 pada akun yang sama)."""
     tanggal = tanggal or datetime.date.today().isoformat()
     ident = profil.get('userId') or '|'.join(str(profil.get(k, '')) for k in
                                              ['kategoriKondisi', 'umur', 'jenisKelamin', 'beratBadan', 'tinggiBadan'])
-    return int(hashlib.sha256(f'{ident}|{tanggal}'.encode()).hexdigest()[:12], 16)
+    konteks = '|'.join(
+        str(profil.get(k) or '').strip().lower()
+        for k in ['kategoriKondisi', 'alergi', 'pantanganMedis', 'tahapDiet', 'jenisOperasi', 'usiaKehamilanMinggu']
+    )
+    return int(hashlib.sha256(f'{ident}|{konteks}|{tanggal}'.encode()).hexdigest()[:12], 16)
 
 def recommend_meal(
     target_kalori: float,
